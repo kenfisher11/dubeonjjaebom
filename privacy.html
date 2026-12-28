@@ -114,7 +114,7 @@ a { color: #C8235A; }
   <tr><td>가입 · 본인인증</td><td>휴대폰 번호, 실명, 생년월일, 성별, 본인인증 결과(통신사 본인확인기관이 주는 값)</td><td>필수</td></tr>
   <tr><td>프로필 작성</td><td>사는 지역(시·군·구, 동 중심 좌표 — 정확한 위치 아님), 혼인 이력(본인이 직접 고름: 미혼·이혼·사별), 사진 2~6장, 소개글, 만나고 싶은 상대(나이·거리), 만남 목적·연락 방식</td><td>필수</td></tr>
   <tr><td>프로필 더 채우기</td><td>목소리 소개, 직업, 자녀·반려동물·음주·흡연, 고향, 인생 노래, 관심사, 질문 답변</td><td>선택</td></tr>
-  <tr><td>실물 확인</td><td>셀카 사진, 얼굴 대조 점수 <span class="tag red">민감정보 · 별도 동의</span></td><td>선택<br><span class="mute">안 하면 "실물 확인" 표시 없음</span></td></tr>
+  <tr><td>실물 확인</td><td>셀카 사진, 얼굴 대조 점수 <span class="tag red">민감정보 · 별도 동의</span></td><td>선택<br><span class="mute">안 하면 추천에 나오지 않고 수다방 이용 불가</span></td></tr>
   <tr><td>이용 중 생기는 정보</td><td>좋아요·넘기기 기록, 편지·대화 내용(목소리 편지를 보내면 그 녹음 파일과 길이), 오늘의 질문 답, 만남 후기, 신고·차단 기록, 결제 등급과 기간, 앱 알림용 기기 토큰, 접속 기록</td><td>자동 생성</td></tr>
   <tr><td>수다방</td><td>들어간 방, 쓴 글·이모티콘·답장, 누른 하트, 마지막으로 읽은 위치, 신고한·신고받은 기록</td><td>자동 생성<br><span class="mute">수다방을 쓸 때만</span></td></tr>
   <tr><td>출시 이벤트 · 친구 초대</td><td>받은 혜택 기록(종류·날짜), 창립 회원 순번, 내 초대 코드, 초대한·초대받은 관계, 혜택을 받은 휴대폰 번호를 되돌릴 수 없게 바꾼 값(해시)</td><td>자동 생성</td></tr>
@@ -131,7 +131,7 @@ a { color: #C8235A; }
 <ul>
   <li><b>목적</b>: 프로필 사진이 본인 사진인지 확인해 "실물 확인" 표시를 붙이기 위해서만 씁니다.</li>
   <li><b>보유</b>: 셀카와 얼굴 특징 정보는 대조가 끝나면 바로 지웁니다. 남는 것은 "확인됨/확인 중" 결과와 확인한 달뿐입니다.</li>
-  <li><b>동의하지 않을 권리</b>: 동의하지 않아도 가입은 됩니다. 다만 "실물 확인" 표시가 붙지 않아 추천에서 덜 보일 수 있습니다.</li>
+  <li><b>동의하지 않을 권리</b>: 동의하지 않아도 가입은 됩니다. 다만 사진 확인을 마치지 않으면 다른 회원의 추천에 나오지 않고 수다방을 이용할 수 없습니다.</li>
   <li>점수가 애매하면 운영자가 사진을 직접 한 번 더 확인합니다.</li>
 </ul>
 
@@ -183,7 +183,7 @@ a { color: #C8235A; }
   <thead><tr><th>받는 곳</th><th>맡기는 일</th></tr></thead>
   <tbody>
   <tr><td>Supabase, Inc.</td><td>회원 정보·사진·대화와 출시 알림 신청 저장, 서버 운영 (저장 위치: 대한민국 서울)</td></tr>
-  <tr><td>Netlify, Inc.</td><td>웹사이트 운영</td></tr>
+  <tr><td>GitHub, Inc.</td><td>웹사이트 운영</td></tr>
   <tr><td>Anthropic, PBC</td><td>AI 소개글 도우미 (회원이 적은 짧은 답으로 소개글 초안 작성)</td></tr>
   <tr><td>650 Industries, Inc. (Expo)</td><td>앱 알림 발송</td></tr>
   <tr><td>Apple Inc., Google LLC</td><td>앱 내 결제 처리</td></tr>
@@ -200,7 +200,7 @@ a { color: #C8235A; }
   <thead><tr><th>받는 곳 · 연락처</th><th>국가</th><th>항목</th><th>시기 · 방법</th><th>보유 기간</th></tr></thead>
   <tbody>
   <tr><td>Supabase, Inc.<br><span class="mute">supabase.com/privacy</span></td><td>미국 (데이터 저장은 서울)</td><td>2번의 회원 정보와 출시 알림 신청 항목</td><td>이용 시 네트워크 전송</td><td>탈퇴 또는 위탁 계약 종료 시까지</td></tr>
-  <tr><td>Netlify, Inc.<br><span class="mute">netlify.com/privacy</span></td><td>미국</td><td>웹사이트 접속 기록(IP 주소 등)</td><td>웹사이트 접속 시</td><td>업체 정책에 따라 삭제</td></tr>
+  <tr><td>GitHub, Inc.<br><span class="mute">docs.github.com/site-policy</span></td><td>미국</td><td>웹사이트 접속 기록(IP 주소 등)</td><td>웹사이트 접속 시</td><td>업체 정책에 따라 삭제</td></tr>
   <tr><td>Anthropic, PBC<br><span class="mute">anthropic.com/legal/privacy</span></td><td>미국</td><td>AI 소개글 도우미에 적은 답 (이름·연락처는 보내지 않음)</td><td>도우미 사용 시</td><td>업체 정책에 따라 일정 기간 후 삭제, AI 학습에 쓰지 않음</td></tr>
   <tr><td>650 Industries, Inc. (Expo)<br><span class="mute">expo.dev/privacy</span></td><td>미국</td><td>기기 알림 토큰, 알림 문구</td><td>알림 발송 시</td><td>발송 후 업체 정책에 따라 삭제</td></tr>
   </tbody>
@@ -254,7 +254,7 @@ a { color: #C8235A; }
 
 <h2 id="p16">16. 변경과 시행일</h2>
 <p>이 방침을 바꿀 때는 시행 7일 전(회원에게 불리한 변경은 30일 전)부터 앱과 웹사이트에 알립니다.</p>
-<p><b>시행일: 2026년 11월 1일</b><br><span class="mute">이전 방침: 2026년 10월 28일 (출시 알림 사전 신청용)</span></p>
+<p><b>시행일: 2026년 11월 1일</b><br><span class="mute">2026년 12월 28일 수정: 웹사이트 운영 업체, 사진 확인을 하지 않을 때의 안내<br>이전 방침: 2026년 10월 28일 (출시 알림 사전 신청용)</span></p>
 
 <footer>© 데이터편의점 · <a href="./">두번째봄 홈</a></footer>
 </main>
